@@ -1,0 +1,29 @@
+# Node / Ionic
+node_modules/
+dist/
+www/
+.capacitor/
+android/
+ios/
+plugins/
+platforms/
+
+# Capacitor
+capacitor.config.ts.bak
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
